@@ -1,0 +1,6 @@
+Default gateway:
+10.0.2.2
+
+A default gateway acts like the exit door from a local network to other networks or the internet.
+
+Without a working default gateway, internet connectivity may fail. 

@@ -1,0 +1,7 @@
+DNS (Domain Name System) trasnlates domain names into IP addresssess.
+Example: 
+google.com -> 142.250.202.14
+
+The file /etc/resolve.conf contains DNS configuration. 
+This Ubuntu Server uses the local DNS resolver:
+127.0.0.53

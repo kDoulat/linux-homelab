@@ -1,0 +1,8 @@
+port 22 -> SSH
+port 53 -> DNS 
+port 68 -> DHCP client 
+
+The command 
+ss -tulpn
+
+shows listening TCP and UDP ports and the services using them.

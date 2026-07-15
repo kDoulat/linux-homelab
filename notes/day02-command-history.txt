@@ -1,0 +1,108 @@
+    1  whoami
+    2  exit
+    3  whoami
+    4  hostname
+    5  ip addr
+    6  ip route
+    7  ping -c 4 10.0.0.2
+    8  ping -c 4 10.0.2.2
+    9  system ct1 status ssh
+   10  systemct1 status ssh
+   11  systemctl status ssh
+   12  ssh localhosst
+   13  ssh localhost
+   14  sudo shutdown now
+   15  hostname
+   16  pwd
+   17  mkdir linux-homelab
+   18  ls
+   19  ls -1
+   20  cd linux-homelab
+   21  mkdir notes scripts screenshots
+   22  ls
+   23  ls -1
+   24  cd notes
+   25  touch day01-installation-notes.txt
+   26  ls -1
+   27  ls-l
+   28  ls -l
+   29  echo "Day 1 - Installed Ubuntu Server in 
+   30  cls
+   31  echo "Day 1 - Installed Ubuntu Server in VirtualBox and configured SSH access from Windows."
+   32  cat day01-installation-notes.txt
+   33  echo "Day 1 - Installed Ubuntu Server in VirtualBox and configured SSH access from Windows." > day01-installation-notes.txt
+   34  cat day01-installation-notes.txt
+   35  cd ..
+   36  pwd
+   37  touch README.md
+   38  ls -1
+   39  pwd
+   40  touch permissions-demo.txt
+   41  ls -l permissions-demo.txt
+   42  chmod 600 permissions-demo.txt
+   43  ls -l
+   44  chmod 755 permissions-demo.txt
+   45  ls -l
+   46  chmod 644 permissions-demo.txt
+   47  ls -l
+   48  whoami
+   49  id
+   50  groups
+   51  systemctl is-active ssh
+   52  systemctl status ssh
+   53  systemctl is-enabled ssh
+   54  sudo apt update
+   55  sudo apt list --upgradable
+   56  sudo apt upgrade
+   57  uname
+   58  hostnamect1
+   59  hostnamectl
+   60  df -h
+   61  free -h
+   62  ip a
+   63  ip r
+   64  ss -tulpn
+   65  nano ~/linux-homelab/README.md
+   66  cat README.md
+   67  cd  ~/linux-homelab
+   68  cat README.md
+   69  cd ..
+   70  cd  ~/linux-homelab
+   71  ls -R
+   72  systemct1 status ssh
+   73  cd ..
+   74  cd  ~/linux-homelab
+   75  systemctl status ssh
+   76  cd ..
+   77  systemctl status ssh
+   78  ip a
+   79  ip r
+   80  hostnamectl
+   81  ls -l permissions-demo.txt
+   82  cd  ~/linux-homelab
+   83  ls -l permissions-demo.txt
+   84  sudo apt list --upgradable
+   85  mv ~/permissions-demo.txt `/linux-homelab/
+   86  q
+   87  mv ~/permissions-demo.txt.
+   88  mv --help
+   89  ls -l permissions-demo.txt
+   90  mv ~/permissions-demo.txt .
+   91  ping -c 4 google.com
+   92  ping -c 4 8.8.8.8
+   93  cat /etc/resolv.conf
+   94  hostname -I
+   95  nslookup google.com
+   96  mkdir -p ~/linux-homelab/notes/networking
+   97  nano  ~/linux-homelab/notes/networking/day02-dns-notes.txt
+   98  ss -tulpn
+   99  nano  ~/linux-homelab/notes/networking/day02-ports-notes.txt
+  100  ping -c 4 1-.0.2.2
+  101  ping -c 4 10.0.2.2
+  102  nano ~/linux-homelab/notes/networking/day02-gateway-notes.txt
+  103  traceroute google.com
+  104  sudo apt install traceroute
+  105  traceroute google.com
+  106  nano ~/linux-homelab/notes/networking/day02-traceroute-notes.txt
+  107  hsitory > ~/linux-homelab/notes/day02-command-history.txt
+  108  history > ~/linux-homelab/notes/day02-command-history.txt

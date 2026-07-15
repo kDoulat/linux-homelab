@@ -1,0 +1,6 @@
+traceroute shows the path (hops) packets take to reach a destination
+
+The first hop was: 
+10.0.2.2 (default gateway)
+
+Many routers may show * * * because they do not respond to traceroute packets or black them using firewalls.

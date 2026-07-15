@@ -1,0 +1,1 @@
+Day 1 - Installed Ubuntu Server in VirtualBox and configured SSH access from Windows.
